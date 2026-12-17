@@ -17,7 +17,7 @@ Hi，我是 Woolpixels，一名独立开发者。
 | --- | --- | --- | --- |
 | <img src="assets/icons/odyssey.png" width="48" height="48" alt="追追追"> | **追追追** · Odyssey | 个人观影收藏。海报墙、片刻、我超爱、追剧日历，不抓取、不社交、不打扰，支持 iCloud 同步。 | [App Store](https://apps.apple.com/cn/app/%E8%BF%BD%E8%BF%BD%E8%BF%BD/id6772548326) |
 | <img src="assets/icons/gutlog.png" width="48" height="48" alt="便历"> | **便历** · GutLog | 轻量记录每日排便，通过日历、地图与统计了解排便规律。支持离线记录、iCloud 同步、Apple 健康及数据备份导入导出。仅供个人记录，不提供医学诊断。 | [App Store](https://apps.apple.com/cn/app/%E4%BE%BF%E5%8E%86-%E6%8E%92%E4%BE%BF%E8%AE%B0%E5%BD%95/id6786214588) |
-| <img src="assets/icons/maki.png" width="48" height="48" alt="巻纂"> | **巻纂** · Maki | 把零散漫画装订成册。支持 PDF / MOBI / AZW3 / EPUB / ZIP / CBZ，自动排序、分册，一键装订成带封面与目录的单行本。macOS · Windows。 | [App Store](https://apps.apple.com/cn/app/id6821601817) · [直接下载](https://github.com/woolpixels/Maki-releases) |
+| <img src="assets/icons/maki.png" width="48" height="48" alt="巻纂"> | **巻纂** · Maki | 把零散漫画装订成册。支持 PDF / MOBI / AZW3 / EPUB / ZIP / CBZ，自动排序、分册，一键装订成带封面与目录的单行本。macOS · Windows。 | [App Store](https://apps.apple.com/cn/app/id6821601817) |
 
 ## 公开工具
 
