@@ -34,8 +34,9 @@ Hi，我是 Woolpixels，一名独立开发者。
 
 为特定需求而做，不一定公开发布。
 
-- **剥ぎ** · Hagi：Figma 插件，一键将设计稿转换为尽可能视觉还原、可继续编辑的分层 PSD，并打包 PNG 与字体清单。
-- **拾影** · Kage：Figma 插件，按图片的真实轮廓，生成可编辑的矢量形状。
+- <img src="assets/icons/hagi.png" width="24" height="24" alt=""> **剥ぎ** · Hagi：Figma 插件，一键将设计稿转换为尽可能视觉还原、可继续编辑的分层 PSD，并打包 PNG 与字体清单。 桌面 · macOS · Windows
+- <img src="assets/icons/kage.png" width="24" height="24" alt=""> **拾影** · Kage：Figma 插件，按图片的真实轮廓，生成可编辑的矢量形状。 Figma · macOS · Windows
+- <img src="assets/icons/nozoki.png" width="24" height="24" alt=""> **覗き** · Nozoki：手机实机预览工具，在 Figma 中选中画框，局域网扫码即看，随时同步设计稿。 Figma · macOS
 - **粘粘又贴贴** · PasteDeck：面向运营物料的 Logo 排版工具。粘贴需求，快速找齐素材、完成排版，支持可编辑 SVG 复制与 PNG 批量打包。
 - **堆堆堆** · PilePilePile：文字构图工具。输入词条自动完成图形排布与图片遮罩，支持可编辑 SVG 与 PNG 导出。
 - **积読** · Tsundoku：个人阅读中枢。整合图书管理、听书、书摘、CP 章节抽取与 Kindle 阅读数据，也能同步到 Notion 读书笔记。
